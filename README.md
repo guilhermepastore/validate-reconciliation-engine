@@ -2,6 +2,16 @@
 
 **Project 06 · [Finance Analytics Portfolio](https://guilhermepastore.github.io/finance-analytics-portfolio)**
 
+### ▶ See it run: [visual report](https://guilhermepastore.github.io/finance-analytics-portfolio/06-validate/) · [printable PDF](https://guilhermepastore.github.io/finance-analytics-portfolio/06-validate/Validate-Reconciliation-Report.pdf)
+
+[![Validate visual report: hours per monthly cycle, execution stages and root-cause results](docs/report.png)](https://guilhermepastore.github.io/finance-analytics-portfolio/06-validate/)
+
+| | |
+|---|---|
+| **Monthly cycle (time model)** | about 110 hours manual → about 14 hours automated (−87%), assumptions shown step by step in the report |
+| **Run** | 2,400 shipments reconciled in 0.11 s; 204 exceptions, each with one root cause |
+| **Origin of the method** | at Samsung SDS, a document-heavy billing process went from about a month to about a day with an Excel macro (attested by the author's former direct supervisor) |
+
 Reconciles what physically moved against what was billed, and — the part that
 matters — says *why* they disagree.
 
